@@ -5,7 +5,7 @@ Classifier Cascade.* IEEEtran conference, 7 authors, 28 references.
 
 ```
 main.tex            The paper.
-main.pdf            Built from main.tex.
+main.pdf            Final CICT 2026 version (from Word, IEEE PDF eXpress certified). `make` overwrites it.
 SUPPLEMENTARY.md    Provenance notes from the earlier, longer draft.
 Makefile            `make` to build, `make clean`.
 figures/            Figures used by main.tex, plus those of the earlier draft.
