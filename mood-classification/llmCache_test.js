@@ -42,7 +42,7 @@ await test("readwrite: first call queries and stores, second call is served from
   assert.deepEqual(await r1.json(), { answer: "calm" });
   assert.deepEqual(await r2.json(), { answer: "calm" });
   assert.equal(calls, 1);
-  assert.deepEqual(llmCacheStats(), { hits: 1, misses: 0, stored: 1, mode: "readwrite" });
+  assert.deepEqual(llmCacheStats(), { hits: 1, misses: 0, stored: 1, live: 1, mode: "readwrite" });
   const rec = JSON.parse(fs.readFileSync(file, "utf8").trim());
   assert.equal(rec.model, "m1");
   assert.equal(rec.request, body);
