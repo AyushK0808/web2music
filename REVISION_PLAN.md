@@ -401,4 +401,4 @@ Every command is in [RUN_COMMANDS.md](RUN_COMMANDS.md). Nothing below marked `[x
 - [x] P-1…P-12 drafted in `paper/main.tex`, with a red `	bd{study: value}` wherever a number is still owed · [x] claims ledger applied (the 50 ms vs 250 ms crossfade discrepancy is corrected in the text) · [x] "bart-large-mini" is not in `main.tex` (it was only in the Word draft; fix it there if the Word file is still used) · [ ] every `	bd` replaced · [ ] page budget (9 pages with placeholders; was 7) · [ ] Word draft synced
 - [ ] Figures and tables rebuilt from scripts; every number traceable
 - [x] R-1 [release checklist](RELEASE.md) written · [ ] release with DOI
-- [x] Response letter [draft](RESPONSE_LETTER.md) · [ ] ⟦cells⟧ filled
+- [x] Response letter (not kept in this repo) · [ ] ⟦cells⟧ filled

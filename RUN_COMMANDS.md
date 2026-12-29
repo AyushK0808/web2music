@@ -434,8 +434,6 @@ cd paper && pdflatex.exe -interaction=nonstopmode main.tex && pdflatex.exe -inte
 
 ## 9. Release (R-1) — see [RELEASE.md](RELEASE.md)
 
-## 10. Response letter — [RESPONSE_LETTER.md](RESPONSE_LETTER.md): fill the `⟦…⟧` cells once the numbers are in.
-
 ---
 
 ## Quick map: study → command → paper
